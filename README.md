@@ -15,6 +15,7 @@ Je m'intéresse surtout à la **Cyber Threat Intelligence** et à la **détectio
 | [**audit-iso27001-ids-ips**](https://github.com/Ghassenn1/audit-iso27001-ids-ips) | Architecture IDS/IPS (Suricata 8, Wazuh, iptables) et audit interne ISO 27001:2022 selon l'ISO 19011 : 5/5 attaques détectées, 2/2 bloquées, 3 NC mineures. |
 | [**pentest-framework**](https://github.com/Ghassenn1/pentest-framework) | Framework Python modulaire : reconnaissance, scan, fingerprinting, détection de versions obsolètes et reporting. |
 | [**pentest-agent**](https://github.com/Ghassenn1/pentest-agent) | Assistant IA pour bug bounty autorisé : recon, tri des résultats par l'IA et brouillons de rapports, avec contrôle strict du scope. |
+| [**wifi-security-toolkit-showcase**](https://github.com/Ghassenn1/wifi-security-toolkit-showcase) | Suite d'audit Wi-Fi en Python (interface graphique, base de données, agent IA, apprentissage de motifs) pour tests autorisés. Vitrine sans code offensif. |
 
 ## Compétences
 
