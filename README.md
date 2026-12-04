@@ -12,6 +12,7 @@ Je m'intéresse surtout à la **Cyber Threat Intelligence** et à la **détectio
 |---|---|
 | [**cti-platform-showcase**](https://github.com/Ghassenn1/cti-platform-showcase) | Plateforme de threat intelligence réalisée en stage : veille CVE (CVSS, exploits, 0-day), réputation IP/DNS (AbuseIPDB, OTX, GreyNoise), triage IA. FastAPI, PostgreSQL, Redis, Kafka, Elasticsearch. |
 | [**soc-lab-nids-hids-siem**](https://github.com/Ghassenn1/soc-lab-nids-hids-siem) | Mini-SOC sous VMware : Suricata et Zeek (NIDS), Wazuh (HIDS), Splunk (SIEM, corrélation), Grafana, attaques réelles depuis Kali. |
+| [**audit-iso27001-ids-ips**](https://github.com/Ghassenn1/audit-iso27001-ids-ips) | Architecture IDS/IPS (Suricata 8, Wazuh, iptables) et audit interne ISO 27001:2022 selon l'ISO 19011 : 5/5 attaques détectées, 2/2 bloquées, 3 NC mineures. |
 | [**pentest-framework**](https://github.com/Ghassenn1/pentest-framework) | Framework Python modulaire : reconnaissance, scan, fingerprinting, détection de versions obsolètes et reporting. |
 | [**pentest-agent**](https://github.com/Ghassenn1/pentest-agent) | Assistant IA pour bug bounty autorisé : recon, tri des résultats par l'IA et brouillons de rapports, avec contrôle strict du scope. |
 
